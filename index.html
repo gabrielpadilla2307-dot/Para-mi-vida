@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Para Alejandra 🌌</title>
+    <title>Para mi Señorita 🌌</title>
     <style>
         :root {
             --primary-pink: #ff69b4;
@@ -11,347 +11,101 @@
             --bg-dark: #050505;
             --text-glow: 0 0 10px rgba(255, 105, 180, 0.8), 0 0 20px rgba(255, 0, 222, 0.5);
         }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        body {
-            background-color: var(--bg-dark);
-            color: white;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            overflow: hidden;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
-
-        #canvas {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 1;
-        }
-
-        .container {
-            position: relative;
-            z-index: 10;
-            width: 90%;
-            max-width: 400px;
-            animation: fadeIn 2s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        h1 {
-            font-size: 1.2rem;
-            font-weight: 300;
-            margin-bottom: 20px;
-            color: rgba(255, 255, 255, 0.8);
-            letter-spacing: 2px;
-        }
-
-        #phrase-container {
-            height: 120px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            margin-bottom: 40px;
-        }
-
-        .phrase {
-            font-size: 1.8rem;
-            font-weight: 600;
-            line-height: 1.4;
-            text-shadow: var(--text-glow);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .nickname {
-            display: block;
-            font-size: 1rem;
-            margin-top: 10px;
-            color: var(--primary-pink);
-            font-style: italic;
-            opacity: 0.9;
-        }
-
-        .btn-love {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            backdrop-filter: blur(10px);
-            padding: 15px 30px;
-            border-radius: 50px;
-            color: white;
-            font-size: 1.1rem;
-            font-weight: 500;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            transition: all 0.3s ease;
-            outline: none;
-            -webkit-user-select: none;
-        }
-
-        .btn-love:active {
-            transform: scale(0.95);
-            background: rgba(255, 105, 180, 0.2);
-            border-color: var(--primary-pink);
-        }
-
-        .audio-control {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            z-index: 100;
-            background: rgba(255, 255, 255, 0.1);
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            cursor: pointer;
-        }
-
-        .heart {
-            position: absolute;
-            pointer-events: none;
-            font-size: 24px;
-            z-index: 5;
-            animation: floatUp 2s ease-out forwards;
-        }
-
-        @keyframes floatUp {
-            0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(-200px) scale(1.5) rotate(45deg); opacity: 0; }
-        }
-
-        .explosion-heart {
-            position: absolute;
-            pointer-events: none;
-            z-index: 100;
-            animation: explode 1s ease-out forwards;
-        }
-
-        @keyframes explode {
-            0% { transform: translate(0, 0) scale(1); opacity: 1; }
-            100% { transform: translate(var(--tx), var(--ty)) scale(0); opacity: 0; }
-        }
-
-        #initial-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: var(--bg-dark);
-            z-index: 1000;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            transition: opacity 1.5s ease;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { background-color: var(--bg-dark); color: white; font-family: sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        #canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; }
+        .container { position: relative; z-index: 10; width: 90%; max-width: 400px; animation: fadeIn 2s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        h1 { font-size: 1.2rem; font-weight: 300; margin-bottom: 20px; color: rgba(255, 255, 255, 0.8); letter-spacing: 2px; }
+        #phrase-container { height: 120px; display: flex; flex-direction: column; justify-content: center; margin-bottom: 40px; }
+        .phrase { font-size: 1.8rem; font-weight: 600; line-height: 1.4; text-shadow: var(--text-glow); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .nickname { display: block; font-size: 1rem; margin-top: 10px; color: var(--primary-pink); font-style: italic; opacity: 0.9; }
+        .btn-love { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.3); backdrop-filter: blur(10px); padding: 15px 30px; border-radius: 50px; color: white; font-size: 1.1rem; font-weight: 500; cursor: pointer; transition: all 0.3s ease; outline: none; }
+        .btn-love:active { transform: scale(0.95); background: rgba(255, 105, 180, 0.2); }
+        .audio-control { position: fixed; bottom: 20px; right: 20px; z-index: 100; background: rgba(255, 255, 255, 0.1); width: 40px; height: 40px; border-radius: 50%; display: flex; justify-content: center; align-items: center; border: 1px solid rgba(255, 255, 255, 0.2); }
+        .heart { position: absolute; pointer-events: none; font-size: 24px; z-index: 5; animation: floatUp 2s ease-out forwards; }
+        @keyframes floatUp { 0% { transform: translateY(0) scale(1); opacity: 1; } 100% { transform: translateY(-200px) scale(1.5); opacity: 0; } }
+        .explosion-heart { position: absolute; pointer-events: none; z-index: 100; animation: explode 1s ease-out forwards; }
+        @keyframes explode { 0% { transform: translate(0, 0) scale(1); opacity: 1; } 100% { transform: translate(var(--tx), var(--ty)) scale(0); opacity: 0; } }
+        #initial-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--bg-dark); z-index: 1000; display: flex; justify-content: center; align-items: center; transition: opacity 1.5s ease; }
     </style>
 </head>
 <body>
-
-    <div id="initial-overlay">
-        <h1 id="intro-text">Esta galaxia es solo para ti, Alejandra 💫</h1>
-    </div>
-
+    <div id="initial-overlay"><h1 id="intro-text">Esta galaxia es solo para ti, Señorita 💫</h1></div>
     <canvas id="canvas"></canvas>
-
     <div class="container">
         <h1>Mi Universo</h1>
-        <div id="phrase-container">
-            <div id="phrase" class="phrase"></div>
-            <div id="nickname" class="nickname"></div>
-        </div>
-        <button class="btn-love" onclick="specialAction(event)">Te amo Alejandra 💖</button>
+        <div id="phrase-container"><div id="phrase" class="phrase"></div><div id="nickname" class="nickname"></div></div>
+        <button class="btn-love" onclick="specialAction(event)">Te amo Señorita 💖</button>
     </div>
-
-    <div class="audio-control" onclick="toggleMusic()">
-        <span id="music-icon">🔇</span>
-    </div>
-
-    <!-- Audio source - Reemplazar con una URL real si se desea -->
-    <audio id="bg-music" loop>
-        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
-    </audio>
-
+    <div class="audio-control" onclick="toggleMusic()"><span id="music-icon">🔇</span></div>
+    <audio id="bg-music" loop><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"></audio>
     <script>
-        const canvas = document.getElementById('canvas');
-        const ctx = canvas.getContext('2d');
-        const phraseEl = document.getElementById('phrase');
-        const nicknameEl = document.getElementById('nickname');
-        const overlay = document.getElementById('initial-overlay');
-        const bgMusic = document.getElementById('bg-music');
+        const canvas = document.getElementById('canvas'); const ctx = canvas.getContext('2d');
+        const phraseEl = document.getElementById('phrase'); const nicknameEl = document.getElementById('nickname');
+        const overlay = document.getElementById('initial-overlay'); const bgMusic = document.getElementById('bg-music');
         const musicIcon = document.getElementById('music-icon');
-
-        let width, height, stars = [], particles = [];
-
+        let width, height, stars = [];
         const phrases = [
-            "Alejandra, eres mi universo entero 💫",
-            "Contigo todo es infinito, Alejandra 💖",
-            "Eres mi estrella favorita, Alejandra ⭐",
-            "Mi lugar favorito siempre será contigo, Alejandra 🌌",
-            "Alejandra, eres mi casualidad más bonita 💕",
+            "Señorita, eres mi universo entero 💫",
+            "Contigo todo es infinito, Señorita 💖",
+            "Eres mi estrella favorita, Señorita ⭐",
+            "Mi lugar favorito siempre será contigo, Señorita 🌌",
+            "Señorita, eres mi casualidad más bonita 💕",
             "Desde que llegaste, mi mundo tiene sentido 💘",
-            "No necesito galaxias si te tengo a ti, Alejandra 🌠"
+            "No necesito galaxias si te tengo a ti, Señorita 🌠"
         ];
-
-        const nicknames = [
-            "Mi amor", "Mi cielo", "Mi vida", "Mi estrella", 
-            "Mi universo", "Mi princesa", "Mi todo", 
-            "Mi niña hermosa", "Mi razón de sonreír"
-        ];
-
+        const nicknames = ["Mi amor", "Mi cielo", "Mi vida", "Mi estrella", "Mi universo", "Mi princesa", "Mi todo", "Mi niña hermosa", "Mi razón de sonreír"];
         let phraseIndex = 0;
-
-        function init() {
-            resize();
-            createStars();
-            animate();
-            
-            setTimeout(() => {
-                overlay.style.opacity = '0';
-                setTimeout(() => overlay.style.display = 'none', 1500);
-            }, 3000);
-
-            updateContent();
-            setInterval(updateContent, 4000);
+        function init() { 
+            resize(); createStars(); animate(); 
+            setTimeout(() => { overlay.style.opacity = '0'; setTimeout(() => overlay.style.display = 'none', 1500); }, 3000);
+            updateContent(); setInterval(updateContent, 4000);
         }
-
-        function resize() {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-        }
-
-        function createStars() {
-            stars = [];
-            for (let i = 0; i < 200; i++) {
-                stars.push({
-                    x: Math.random() * width,
-                    y: Math.random() * height,
-                    size: Math.random() * 2,
-                    speed: Math.random() * 0.5,
-                    opacity: Math.random()
-                });
-            }
-        }
-
+        function resize() { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; }
+        function createStars() { stars = []; for (let i = 0; i < 200; i++) stars.push({ x: Math.random() * width, y: Math.random() * height, size: Math.random() * 2, speed: Math.random() * 0.5, opacity: Math.random() }); }
         function animate() {
             ctx.clearRect(0, 0, width, height);
-            
-            // Draw Stars
-            stars.forEach(star => {
-                ctx.fillStyle = `rgba(255, 255, 255, ${star.opacity})`;
-                ctx.beginPath();
-                ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
-                ctx.fill();
-                
-                star.y += star.speed;
-                if (star.y > height) star.y = 0;
-            });
-
-            // Nebula Effect (Gradient)
+            stars.forEach(star => { ctx.fillStyle = `rgba(255, 255, 255, ${star.opacity})`; ctx.beginPath(); ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2); ctx.fill(); star.y += star.speed; if (star.y > height) star.y = 0; });
             const gradient = ctx.createRadialGradient(width/2, height/2, 0, width/2, height/2, width);
-            gradient.addColorStop(0, 'transparent');
-            gradient.addColorStop(0.5, 'rgba(128, 0, 128, 0.05)');
-            gradient.addColorStop(1, 'rgba(0, 0, 255, 0.05)');
-            ctx.fillStyle = gradient;
-            ctx.fillRect(0, 0, width, height);
-
+            gradient.addColorStop(0, 'transparent'); gradient.addColorStop(0.5, 'rgba(128, 0, 128, 0.05)'); gradient.addColorStop(1, 'rgba(0, 0, 255, 0.05)');
+            ctx.fillStyle = gradient; ctx.fillRect(0, 0, width, height);
             requestAnimationFrame(animate);
         }
-
         function updateContent() {
-            phraseEl.style.opacity = '0';
-            nicknameEl.style.opacity = '0';
-            phraseEl.style.transform = 'scale(0.9)';
-            
+            phraseEl.style.opacity = '0'; nicknameEl.style.opacity = '0';
             setTimeout(() => {
                 phraseEl.textContent = phrases[phraseIndex];
                 nicknameEl.textContent = nicknames[Math.floor(Math.random() * nicknames.length)];
-                
-                phraseEl.style.opacity = '1';
-                nicknameEl.style.opacity = '1';
-                phraseEl.style.transform = 'scale(1)';
-                
+                phraseEl.style.opacity = '1'; nicknameEl.style.opacity = '1';
                 phraseIndex = (phraseIndex + 1) % phrases.length;
             }, 800);
         }
-
         function createHeart(x, y) {
-            const heart = document.createElement('div');
-            heart.className = 'heart';
-            heart.innerHTML = '💖';
-            heart.style.left = (x - 12) + 'px';
-            heart.style.top = (y - 12) + 'px';
-            document.body.appendChild(heart);
-            setTimeout(() => heart.remove(), 2000);
+            const heart = document.createElement('div'); heart.className = 'heart'; heart.innerHTML = '💖';
+            heart.style.left = (x - 12) + 'px'; heart.style.top = (y - 12) + 'px';
+            document.body.appendChild(heart); setTimeout(() => heart.remove(), 2000);
         }
-
         function specialAction(event) {
             event.stopPropagation();
             const rect = event.target.getBoundingClientRect();
-            const centerX = rect.left + rect.width / 2;
-            const centerY = rect.top + rect.height / 2;
-
+            const centerX = rect.left + rect.width / 2; const centerY = rect.top + rect.height / 2;
             for (let i = 0; i < 20; i++) {
-                const h = document.createElement('div');
-                h.className = 'explosion-heart';
-                h.innerHTML = '❤️';
-                const tx = (Math.random() - 0.5) * 300;
-                const ty = (Math.random() - 0.5) * 300;
-                h.style.setProperty('--tx', tx + 'px');
-                h.style.setProperty('--ty', ty + 'px');
-                h.style.left = centerX + 'px';
-                h.style.top = centerY + 'px';
-                document.body.appendChild(h);
-                setTimeout(() => h.remove(), 1000);
+                const h = document.createElement('div'); h.className = 'explosion-heart'; h.innerHTML = '❤️';
+                const tx = (Math.random() - 0.5) * 300; const ty = (Math.random() - 0.5) * 300;
+                h.style.setProperty('--tx', tx + 'px'); h.style.setProperty('--ty', ty + 'px');
+                h.style.left = centerX + 'px'; h.style.top = centerY + 'px';
+                document.body.appendChild(h); setTimeout(() => h.remove(), 1000);
             }
-            
-            const originalText = phraseEl.textContent;
             phraseEl.textContent = "¡Siempre contigo ❤️!";
-            phraseEl.style.color = "var(--primary-pink)";
-            
-            setTimeout(() => {
-                phraseEl.style.color = "white";
-                updateContent();
-            }, 3000);
-
-            if (bgMusic.paused) {
-                toggleMusic();
-            }
+            setTimeout(() => updateContent(), 3000);
+            if (bgMusic.paused) toggleMusic();
         }
-
         function toggleMusic() {
-            if (bgMusic.paused) {
-                bgMusic.play().catch(e => console.log("Audio play blocked"));
-                musicIcon.textContent = '🔊';
-            } else {
-                bgMusic.pause();
-                musicIcon.textContent = '🔇';
-            }
+            if (bgMusic.paused) { bgMusic.play().catch(e => {}); musicIcon.textContent = '🔊'; }
+            else { bgMusic.pause(); musicIcon.textContent = '🔇'; }
         }
-
-        window.addEventListener('click', (e) => {
-            createHeart(e.clientX, e.clientY);
-        });
-
+        window.addEventListener('click', (e) => createHeart(e.clientX, e.clientY));
         window.addEventListener('resize', resize);
         window.onload = init;
     </script>
